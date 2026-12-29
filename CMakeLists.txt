@@ -51,3 +51,5 @@ add_subdirectory(engine)
 
 # --- Include Sub-Apps ---
 add_subdirectory(apps)
+
+add_subdirectory(raytrace)
